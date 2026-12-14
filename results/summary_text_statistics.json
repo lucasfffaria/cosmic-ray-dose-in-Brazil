@@ -1,0 +1,86 @@
+{
+ "field_intensity_uT": {
+  "min": 22.1539296875,
+  "max": 28.940021484375
+ },
+ "atmospheric_depth_gcm2": {
+  "min": 755.4876098632812,
+  "max": 1036.7880859375
+ },
+ "depth_era5land_minus_ussa1976_gcm2": {
+  "p01": -2.457763671875,
+  "p99": 5.62237548828125
+ },
+ "soil_water_mass_fraction": {
+  "p01": 0.08237723752856255,
+  "p50": 0.21123579889535904,
+  "p99": 0.25005245208740234
+ },
+ "gtopo30_minus_glo30_m": {
+  "mean": -1.8649539425447668,
+  "sd": 72.03742599090194
+ },
+ "neutron_nSvh": {
+  "min": 3.8670756816864014,
+  "max": 35.23632049560547
+ },
+ "muon_nSvh": {
+  "min": 21.310956954956055,
+  "max": 35.87738800048828
+ },
+ "neutron_share_pct": {
+  "min": 12.719239234924316,
+  "max": 35.0418815612793,
+  "p01": 13.15521474838257,
+  "p99": 22.81435827255249
+ },
+ "muon_share_pct": {
+  "min": 35.67941071609718,
+  "max": 70.10448355582858
+ },
+ "air_dose_area_share_pct": {
+  "below_31_nGyh": 42.59348830574031,
+  "above_36_nGyh": 11.161042211283055
+ },
+ "sea_level_everywhere_nSvh": {
+  "min": 30.401302337646484,
+  "max": 33.3275146484375
+ },
+ "sea_level_dose_at_minima_nSvh": {
+  "at_field_intensity_minimum": 32.46546173095703,
+  "at_cutoff_minimum": 33.14017868041992
+ },
+ "solar_cycle_range_pct": {
+  "effective": {
+   "min": 8.491446495056152,
+   "max": 11.22750473022461
+  },
+  "neutron": {
+   "min": 10.09092903137207,
+   "max": 15.86955738067627
+  }
+ },
+ "seasonal_range_pct_median": {
+  "effective": 1.3734586238861084,
+  "neutron": 3.579181432723999
+ },
+ "secular_2025_vs_1955": {
+  "effective_pct_max": 10.00028133392334,
+  "cutoff_GV_min": -3.052773952484131
+ },
+ "reference_vs_unscear2000_pct": {
+  "min": -27.590473175048828,
+  "max": 2.46968674659729
+ },
+ "reference_vs_boltneva_pct": {
+  "min": -2.8220460414886475,
+  "max": 4.787181377410889
+ },
+ "municipalities_above_100k": {
+  "count": 319,
+  "population_share_pct": 56.93149182982764,
+  "annual_outdoor_mSv_this_work": 0.3311524709126191,
+  "annual_outdoor_mSv_unscear2000": 0.3439409390074553,
+  "annual_outdoor_mSv_unscear2000_printed_coefficient": 0.3626360004315659
+ }
+}

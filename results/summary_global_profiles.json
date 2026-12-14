@@ -1,0 +1,24 @@
+{
+ "-15": {
+  "brazil_sector_mean": 31.305171921935397,
+  "rest_of_parallel_mean": 30.615132380009953,
+  "parallel_min": 29.93127312811091,
+  "parallel_max": 32.07449774106883,
+  "lon_of_max": -12.0,
+  "neutron_brazil_sector": 4.228763078432016,
+  "neutron_rest": 3.98773686365837,
+  "rc_brazil_sector": 11.155249999999999,
+  "rc_rest": 12.532710280373832
+ },
+ "-25": {
+  "brazil_sector_mean": 32.232171486328966,
+  "rest_of_parallel_mean": 32.41107888875549,
+  "parallel_min": 30.905975052245317,
+  "parallel_max": 33.932429401102766,
+  "lon_of_max": -6.0,
+  "neutron_brazil_sector": 4.658472429147571,
+  "neutron_rest": 4.806510425843934,
+  "rc_brazil_sector": 9.316749999999999,
+  "rc_rest": 9.148629283489097
+ }
+}

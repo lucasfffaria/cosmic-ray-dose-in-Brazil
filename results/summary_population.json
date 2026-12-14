@@ -1,0 +1,124 @@
+{
+ "population": 203002021.0,
+ "area_weighted": {
+  "effective_nSvh": 35.41324740768141,
+  "annual_outdoor_mSv": 0.31043252677573524,
+  "air_nGyh": 32.22806901317695,
+  "h10_nSvh": 42.26370460889125,
+  "elevation_m": 320.53544566493395,
+  "cutoff_GV": 11.508073577119942,
+  "quantiles_effective_nSvh": {
+   "0.01": 30.766371634785465,
+   "0.05": 31.090384917949898,
+   "0.25": 32.20582115687743,
+   "0.5": 34.1232867806885,
+   "0.75": 37.382203038929596,
+   "0.95": 44.149236090563136,
+   "0.99": 49.01832138419659
+  }
+ },
+ "population_weighted": {
+  "effective_nSvh": 37.44462528560442,
+  "annual_outdoor_mSv": 0.3282395852536083,
+  "annual_unscear_occupancy_mSv": 0.275721251613031,
+  "air_nGyh": 33.477531130187465,
+  "h10_nSvh": 44.79252858553909,
+  "elevation_m": 409.8604383694281,
+  "cutoff_GV": 10.278442382612825,
+  "components_effective_nSvh": {
+   "neutron": 6.576813467770654,
+   "proton": 1.5605452232602222,
+   "ions": 0.002608336506980229,
+   "muon": 23.27024511413539,
+   "electron": 3.138995479319931,
+   "photon": 2.8954176646112386,
+   "total": 37.44462528560442
+  },
+  "quantiles_effective_nSvh": {
+   "0.01": 30.772413774703235,
+   "0.05": 31.007730957344393,
+   "0.25": 32.34570653605591,
+   "0.5": 36.463453334071026,
+   "0.75": 42.743977503883784,
+   "0.95": 46.313242765527505,
+   "0.99": 49.79918780205541
+  }
+ },
+ "collective_dose_manSv_per_year_outdoor": 66633.29917868429,
+ "population_share_above": {
+  "35_nSvh": 0.5419335209475574,
+  "40_nSvh": 0.36524005344754673,
+  "45_nSvh": 0.08798739496292995,
+  "50_nSvh": 0.009032811550186488,
+  "60_nSvh": 0.000268810131698147
+ },
+ "alternative_scenarios": {
+  "reference": {
+   "pop_weighted_nSvh": 37.44462528560442,
+   "pop_weighted_annual_outdoor_mSv": 0.3282395852536083,
+   "area_weighted_nSvh": 35.41324740768141
+  },
+  "solar_minimum": {
+   "pop_weighted_nSvh": 38.351559941239756,
+   "pop_weighted_annual_outdoor_mSv": 0.33618977444490766,
+   "area_weighted_nSvh": 36.24345400834155
+  },
+  "solar_maximum": {
+   "pop_weighted_nSvh": 34.82340812386077,
+   "pop_weighted_annual_outdoor_mSv": 0.3052619956137635,
+   "area_weighted_nSvh": 32.9831634472083
+  },
+  "centred_dipole": {
+   "pop_weighted_nSvh": 35.090453989583665,
+   "pop_weighted_annual_outdoor_mSv": 0.3076029196726904,
+   "area_weighted_nSvh": 33.80077340456507
+  },
+  "rc_parma_map": {
+   "pop_weighted_nSvh": 36.9999808869447,
+   "pop_weighted_annual_outdoor_mSv": 0.3243418324549572,
+   "area_weighted_nSvh": 35.132105462074904
+  },
+  "ussa1976_atmosphere": {
+   "pop_weighted_nSvh": 37.79053311869451,
+   "pop_weighted_annual_outdoor_mSv": 0.33127181331847605,
+   "area_weighted_nSvh": 35.464903522567695
+  },
+  "soil_water_0p15": {
+   "pop_weighted_nSvh": 37.58499314134835,
+   "pop_weighted_annual_outdoor_mSv": 0.32947004987705963,
+   "area_weighted_nSvh": 35.52809633566663
+  },
+  "sea_level_everywhere": {
+   "pop_weighted_nSvh": 31.676130115703316,
+   "pop_weighted_annual_outdoor_mSv": 0.2776729565942552,
+   "area_weighted_nSvh": 31.22872983995929
+  },
+  "uniform_cutoff": {
+   "pop_weighted_nSvh": 36.4904732188717,
+   "pop_weighted_annual_outdoor_mSv": 0.3198754882366293,
+   "area_weighted_nSvh": 35.31703729553929
+  },
+  "sato2016_configuration": {
+   "pop_weighted_nSvh": 37.49692301984717,
+   "pop_weighted_annual_outdoor_mSv": 0.3286980271919803,
+   "area_weighted_nSvh": 35.29771709271816
+  },
+  "sato2016_configuration_with_glo30": {
+   "pop_weighted_nSvh": 37.49419889292119,
+   "pop_weighted_annual_outdoor_mSv": 0.3286741474953471,
+   "area_weighted_nSvh": 35.32156674524999
+  },
+  "unscear2000_analytical": {
+   "pop_weighted_nSvh": 38.829172034960095,
+   "pop_weighted_annual_outdoor_mSv": 0.3403765220584602,
+   "area_weighted_nSvh": 36.9736151373193
+  }
+ },
+ "unscear2000_pop_weighted_with_occupancy_mSv": 0.2859162785291066,
+ "boltneva_usgs_air_nGyh": {
+  "area_weighted": 32.09901318607652,
+  "pop_weighted": 32.98459097294235,
+  "min": 29.640783052905316,
+  "max": 68.3073939878968
+ }
+}

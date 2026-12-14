@@ -1,0 +1,12 @@
+{
+ "census_cells": 8860553,
+ "census_cells_inhabited": 1501555,
+ "census_cells_outside_grid": 743,
+ "census_population": 203002064,
+ "census_households": 72546543,
+ "population_moved_to_nearest_valid_cell": 748661,
+ "population_moved_pct": 0.3687947724511806,
+ "population_discarded": 43,
+ "population_rasterized": 203002021.0,
+ "cells_30s_with_population": 1500294
+}

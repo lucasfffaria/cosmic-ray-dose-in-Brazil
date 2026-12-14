@@ -1,0 +1,103 @@
+{
+ "grid_points": 8245,
+ "penumbra_width_GV": {
+  "median": 0.5099999999999998,
+  "max": 2.3999999999999995
+ },
+ "deviation_from_four_neighbours_GV": {
+  "sd": 0.02061100569586839,
+  "max_abs": 0.14250000000000096
+ },
+ "external_field_TSY89c": {
+  "points": [
+   {
+    "lat": -30.0,
+    "lon": -70.0,
+    "rc_internal_GV": 9.53,
+    "rc_with_TSY89c_GV": 9.49,
+    "lowering_GV": 0.03999999999999915
+   },
+   {
+    "lat": -30.0,
+    "lon": -55.0,
+    "rc_internal_GV": 8.39,
+    "rc_with_TSY89c_GV": 8.33,
+    "lowering_GV": 0.0600000000000005
+   },
+   {
+    "lat": -30.0,
+    "lon": -45.0,
+    "rc_internal_GV": 7.54,
+    "rc_with_TSY89c_GV": 7.41,
+    "lowering_GV": 0.1299999999999999
+   },
+   {
+    "lat": -30.0,
+    "lon": -35.0,
+    "rc_internal_GV": 6.66,
+    "rc_with_TSY89c_GV": 6.51,
+    "lowering_GV": 0.15000000000000036
+   },
+   {
+    "lat": -15.0,
+    "lon": -70.0,
+    "rc_internal_GV": 11.67,
+    "rc_with_TSY89c_GV": 11.64,
+    "lowering_GV": 0.02999999999999936
+   },
+   {
+    "lat": -15.0,
+    "lon": -55.0,
+    "rc_internal_GV": 11.25,
+    "rc_with_TSY89c_GV": 11.21,
+    "lowering_GV": 0.03999999999999915
+   },
+   {
+    "lat": -15.0,
+    "lon": -45.0,
+    "rc_internal_GV": 10.82,
+    "rc_with_TSY89c_GV": 10.76,
+    "lowering_GV": 0.0600000000000005
+   },
+   {
+    "lat": -15.0,
+    "lon": -35.0,
+    "rc_internal_GV": 10.29,
+    "rc_with_TSY89c_GV": 10.23,
+    "lowering_GV": 0.05999999999999872
+   },
+   {
+    "lat": 0.0,
+    "lon": -70.0,
+    "rc_internal_GV": 12.51,
+    "rc_with_TSY89c_GV": 12.46,
+    "lowering_GV": 0.049999999999998934
+   },
+   {
+    "lat": 0.0,
+    "lon": -55.0,
+    "rc_internal_GV": 12.81,
+    "rc_with_TSY89c_GV": 12.77,
+    "lowering_GV": 0.040000000000000924
+   },
+   {
+    "lat": 0.0,
+    "lon": -45.0,
+    "rc_internal_GV": 12.9,
+    "rc_with_TSY89c_GV": 12.86,
+    "lowering_GV": 0.040000000000000924
+   },
+   {
+    "lat": 0.0,
+    "lon": -35.0,
+    "rc_internal_GV": 12.92,
+    "rc_with_TSY89c_GV": 12.88,
+    "lowering_GV": 0.03999999999999915
+   }
+  ],
+  "lowering_GV": {
+   "min": 0.02999999999999936,
+   "max": 0.15000000000000036
+  }
+ }
+}

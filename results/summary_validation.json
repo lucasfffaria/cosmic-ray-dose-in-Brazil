@@ -1,0 +1,47 @@
+{
+ "federico_altitude_ratio_2400_over_680": {
+  "measured": 1.8101983002832862,
+  "parma419": 3.7156874826073136,
+  "long_counter": 3.1536926147704594
+ },
+ "sato2016_total_ratio": 0.9971424195849422,
+ "cutoff_otso_minus_parma_GV": {
+  "1995": {
+   "mean": 0.25491711497306824,
+   "rms": 0.2879483103752136
+  },
+  "2005": {
+   "mean": 0.044699136167764664,
+   "rms": 0.061468809843063354
+  },
+  "2015": {
+   "mean": -0.17090997099876404,
+   "rms": 0.1919058859348297
+  },
+  "2025": {
+   "mean": -0.40564998984336853,
+   "rms": 0.45710498094558716
+  }
+ },
+ "correlations": {
+  "nondipole_enhancement_vs_field_intensity": -0.8372453962801457,
+  "nondipole_enhancement_vs_latitude": -0.9206625270484967,
+  "cutoff_vs_field_intensity": 0.8214706770865631,
+  "cutoff_vs_elevation": -0.528152855153736,
+  "cutoff_vs_elevation_population_weighted": -0.3407104937867063
+ },
+ "minima_in_brazil": {
+  "field_intensity": {
+   "nT": 22153.9296875,
+   "lat": -28.7875,
+   "lon": -56.27916666666667,
+   "rc_there_GV": 8.739053726196289
+  },
+  "cutoff": {
+   "GV": 7.424488067626953,
+   "lat": -33.74583333333333,
+   "lon": -53.37916666666666,
+   "field_there_nT": 22513.693359375
+  }
+ }
+}

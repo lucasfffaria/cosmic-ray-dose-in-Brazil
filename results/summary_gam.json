@@ -1,0 +1,199 @@
+{
+  "n": 400000,
+  "ln_effective": {
+    "elevation": {
+      "r2_adj": 0.9810824,
+      "deviance_explained": 0.98108327,
+      "residual_sd": 0.01546733
+    },
+    "cutoff": {
+      "r2_adj": 0.56078598,
+      "deviance_explained": 0.56080678,
+      "residual_sd": 0.07452812
+    },
+    "elevation_cutoff": {
+      "r2_adj": 0.99899211,
+      "deviance_explained": 0.99899221,
+      "residual_sd": 0.00357008
+    },
+    "elevation_cutoff_interaction": {
+      "r2_adj": 0.99929832,
+      "deviance_explained": 0.99929851,
+      "residual_sd": 0.00297854
+    },
+    "dipole_latitude": {
+      "r2_adj": 0.54849915,
+      "deviance_explained": 0.54852057,
+      "residual_sd": 0.07556337
+    },
+    "elevation_dipole_latitude": {
+      "r2_adj": 0.99904131,
+      "deviance_explained": 0.9990414,
+      "residual_sd": 0.00348186
+    },
+    "elevation_dipole_latitude_F": {
+      "r2_adj": 0.99925754,
+      "deviance_explained": 0.99925765,
+      "residual_sd": 0.00306406
+    },
+    "saa_test": {
+      "residual_sd_after_elevation_dipole": 0.00348186,
+      "residual_range_pct": {
+        "1%": -0.77943705,
+        "50%": -0.04566583,
+        "99%": 0.96144898
+      },
+      "cor_residual_F": 0.08902798,
+      "cor_residual_rc_minus_dipole": -0.04576083,
+      "r2_gain_from_F": 0.00021623,
+      "share_of_remaining_variance_explained_by_F": 0.22558753
+    }
+  },
+  "ln_neutron": {
+    "elevation": {
+      "r2_adj": 0.96592956,
+      "deviance_explained": 0.96593112,
+      "residual_sd": 0.04637831
+    },
+    "cutoff": {
+      "r2_adj": 0.5937383,
+      "deviance_explained": 0.59375753,
+      "residual_sd": 0.16015065
+    },
+    "elevation_cutoff": {
+      "r2_adj": 0.99528216,
+      "deviance_explained": 0.99528259,
+      "residual_sd": 0.0172579
+    },
+    "elevation_cutoff_interaction": {
+      "r2_adj": 0.99567566,
+      "deviance_explained": 0.99567681,
+      "residual_sd": 0.01652107
+    },
+    "dipole_latitude": {
+      "r2_adj": 0.57534826,
+      "deviance_explained": 0.5753684,
+      "residual_sd": 0.16373526
+    },
+    "elevation_dipole_latitude": {
+      "r2_adj": 0.99467976,
+      "deviance_explained": 0.99468023,
+      "residual_sd": 0.01832662
+    },
+    "elevation_dipole_latitude_F": {
+      "r2_adj": 0.99628189,
+      "deviance_explained": 0.99628239,
+      "residual_sd": 0.01532032
+    },
+    "saa_test": {
+      "residual_sd_after_elevation_dipole": 0.01832662,
+      "residual_range_pct": {
+        "1%": -2.9787928,
+        "50%": -0.3241502,
+        "99%": 5.74537281
+      },
+      "cor_residual_F": 0.12911199,
+      "cor_residual_rc_minus_dipole": -0.04926686,
+      "r2_gain_from_F": 0.00160213,
+      "share_of_remaining_variance_explained_by_F": 0.30117103
+    }
+  },
+  "ln_muon": {
+    "elevation": {
+      "r2_adj": 0.97720185,
+      "deviance_explained": 0.97720291,
+      "residual_sd": 0.00771898
+    },
+    "cutoff": {
+      "r2_adj": 0.57578418,
+      "deviance_explained": 0.57580427,
+      "residual_sd": 0.03329687
+    },
+    "elevation_cutoff": {
+      "r2_adj": 0.99931483,
+      "deviance_explained": 0.9993149,
+      "residual_sd": 0.00133813
+    },
+    "elevation_cutoff_interaction": {
+      "r2_adj": 0.9995893,
+      "deviance_explained": 0.99958941,
+      "residual_sd": 0.00103591
+    },
+    "dipole_latitude": {
+      "r2_adj": 0.56257378,
+      "deviance_explained": 0.56259453,
+      "residual_sd": 0.03381133
+    },
+    "elevation_dipole_latitude": {
+      "r2_adj": 0.99947156,
+      "deviance_explained": 0.99947161,
+      "residual_sd": 0.00117516
+    },
+    "elevation_dipole_latitude_F": {
+      "r2_adj": 0.9996105,
+      "deviance_explained": 0.99961056,
+      "residual_sd": 0.00100888
+    },
+    "saa_test": {
+      "residual_sd_after_elevation_dipole": 0.00117516,
+      "residual_range_pct": {
+        "1%": -0.31785556,
+        "50%": 0.00322384,
+        "99%": 0.35878212
+      },
+      "cor_residual_F": 0.04333726,
+      "cor_residual_rc_minus_dipole": -0.05413834,
+      "r2_gain_from_F": 0.00013894,
+      "share_of_remaining_variance_explained_by_F": 0.26295872
+    }
+  },
+  "ln_air": {
+    "elevation": {
+      "r2_adj": 0.98498865,
+      "deviance_explained": 0.98498934,
+      "residual_sd": 0.0100266
+    },
+    "cutoff": {
+      "r2_adj": 0.55469291,
+      "deviance_explained": 0.55471399,
+      "residual_sd": 0.05461017
+    },
+    "elevation_cutoff": {
+      "r2_adj": 0.9992968,
+      "deviance_explained": 0.99929687,
+      "residual_sd": 0.00217007
+    },
+    "elevation_cutoff_interaction": {
+      "r2_adj": 0.99963182,
+      "deviance_explained": 0.99963192,
+      "residual_sd": 0.0015701
+    },
+    "dipole_latitude": {
+      "r2_adj": 0.54672001,
+      "deviance_explained": 0.54674151,
+      "residual_sd": 0.05509687
+    },
+    "elevation_dipole_latitude": {
+      "r2_adj": 0.99960691,
+      "deviance_explained": 0.99960695,
+      "residual_sd": 0.00162248
+    },
+    "elevation_dipole_latitude_F": {
+      "r2_adj": 0.99971177,
+      "deviance_explained": 0.99971181,
+      "residual_sd": 0.00138929
+    },
+    "saa_test": {
+      "residual_sd_after_elevation_dipole": 0.00162248,
+      "residual_range_pct": {
+        "1%": -0.51011267,
+        "50%": 0.01409939,
+        "99%": 0.3832966
+      },
+      "cor_residual_F": -0.03627149,
+      "cor_residual_rc_minus_dipole": -0.01277151,
+      "r2_gain_from_F": 0.00010486,
+      "share_of_remaining_variance_explained_by_F": 0.26679356
+    }
+  }
+}

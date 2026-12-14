@@ -1,0 +1,397 @@
+{
+ "reference_values": {
+  "h": 320.53544566493395,
+  "rc": 11.508073577119942,
+  "g": 0.19691816269909906
+ },
+ "variance_shares_pct": {
+  "effective|area": {
+   "elevation": 91.907,
+   "geomagnetic": 13.775,
+   "atmosphere": -6.307,
+   "soil_water": 0.625,
+   "sd_ln": 0.11240449533048152,
+   "single_factor_variance_pct": {
+    "elevation": 86.118,
+    "geomagnetic": 3.791,
+    "atmosphere": 0.158,
+    "soil_water": 0.089
+   },
+   "two_factor_elev_geomag_variance_pct": 111.945
+  },
+  "effective|population": {
+   "elevation": 94.856,
+   "geomagnetic": 10.585,
+   "atmosphere": -4.996,
+   "soil_water": -0.446,
+   "sd_ln": 0.14367706652260673,
+   "single_factor_variance_pct": {
+    "elevation": 91.319,
+    "geomagnetic": 3.112,
+    "atmosphere": 0.125,
+    "soil_water": 0.046
+   },
+   "two_factor_elev_geomag_variance_pct": 111.423
+  },
+  "neutron|area": {
+   "elevation": 88.074,
+   "geomagnetic": 15.811,
+   "atmosphere": -6.005,
+   "soil_water": 2.12,
+   "sd_ln": 0.25117741547655725,
+   "single_factor_variance_pct": {
+    "elevation": 80.68,
+    "geomagnetic": 5.681,
+    "atmosphere": 0.174,
+    "soil_water": 0.699
+   },
+   "two_factor_elev_geomag_variance_pct": 108.772
+  },
+  "neutron|population": {
+   "elevation": 94.515,
+   "geomagnetic": 11.041,
+   "atmosphere": -4.471,
+   "soil_water": -1.084,
+   "sd_ln": 0.3122771742478739,
+   "single_factor_variance_pct": {
+    "elevation": 92.038,
+    "geomagnetic": 5.185,
+    "atmosphere": 0.147,
+    "soil_water": 0.38
+   },
+   "two_factor_elev_geomag_variance_pct": 111.99
+  },
+  "muon|area": {
+   "elevation": 90.371,
+   "geomagnetic": 15.4,
+   "atmosphere": -5.771,
+   "soil_water": 0.0,
+   "sd_ln": 0.051097946436104644,
+   "single_factor_variance_pct": {
+    "elevation": 83.535,
+    "geomagnetic": 4.379,
+    "atmosphere": 0.177,
+    "soil_water": 0.0
+   },
+   "two_factor_elev_geomag_variance_pct": 111.978
+  },
+  "muon|population": {
+   "elevation": 93.751,
+   "geomagnetic": 11.724,
+   "atmosphere": -5.475,
+   "soil_water": 0.0,
+   "sd_ln": 0.06379349082886394,
+   "single_factor_variance_pct": {
+    "elevation": 89.543,
+    "geomagnetic": 3.325,
+    "atmosphere": 0.148,
+    "soil_water": 0.0
+   },
+   "two_factor_elev_geomag_variance_pct": 111.287
+  },
+  "air|area": {
+   "elevation": 93.798,
+   "geomagnetic": 12.514,
+   "atmosphere": -6.312,
+   "soil_water": 0.0,
+   "sd_ln": 0.08179986452670585,
+   "single_factor_variance_pct": {
+    "elevation": 89.333,
+    "geomagnetic": 3.124,
+    "atmosphere": 0.161,
+    "soil_water": 0.0
+   },
+   "two_factor_elev_geomag_variance_pct": 113.112
+  },
+  "air|population": {
+   "elevation": 95.555,
+   "geomagnetic": 9.375,
+   "atmosphere": -4.93,
+   "soil_water": 0.0,
+   "sd_ln": 0.1055693484713331,
+   "single_factor_variance_pct": {
+    "elevation": 92.429,
+    "geomagnetic": 2.409,
+    "atmosphere": 0.125,
+    "soil_water": 0.0
+   },
+   "two_factor_elev_geomag_variance_pct": 110.232
+  }
+ },
+ "counterfactual_r2": {
+  "effective": {
+   "area": {
+    "elevation_only": 0.9807956860380269,
+    "geomagnetic_only": 0.4071729301691218,
+    "elevation_plus_geomagnetic": 0.9984683762935703
+   },
+   "population": {
+    "elevation_only": 0.9840915855890059,
+    "geomagnetic_only": 0.19478263188570313,
+    "elevation_plus_geomagnetic": 0.9985486494123927
+   }
+  },
+  "neutron": {
+   "area": {
+    "elevation_only": 0.9644926832842787,
+    "geomagnetic_only": 0.41529905771127223,
+    "elevation_plus_geomagnetic": 0.993295226842432
+   },
+   "population": {
+    "elevation_only": 0.9718117692699245,
+    "geomagnetic_only": 0.20099868424562878,
+    "elevation_plus_geomagnetic": 0.9949380495905028
+   }
+  },
+  "muon": {
+   "area": {
+    "elevation_only": 0.977050967832916,
+    "geomagnetic_only": 0.4746715236109375,
+    "elevation_plus_geomagnetic": 0.9991626123833918
+   },
+   "population": {
+    "elevation_only": 0.9779392527024932,
+    "geomagnetic_only": 0.2694238718129496,
+    "elevation_plus_geomagnetic": 0.9995298589150897
+   }
+  },
+  "air": {
+   "area": {
+    "elevation_only": 0.9849359778205958,
+    "geomagnetic_only": 0.41955779391531733,
+    "elevation_plus_geomagnetic": 0.9990959588539279
+   },
+   "population": {
+    "elevation_only": 0.9869156305066105,
+    "geomagnetic_only": 0.20913827152792108,
+    "elevation_plus_geomagnetic": 0.9992311807991936
+   }
+  }
+ },
+ "two_factor_pct": {
+  "effective|area": {
+   "elevation_alone": 76.416,
+   "geomagnetic_alone": 2.501,
+   "joint_covariance_interaction": 20.874,
+   "pressure_field_and_soil_water": 0.209,
+   "elevation_shapley": 86.853,
+   "geomagnetic_shapley": 12.938
+  },
+  "effective|population": {
+   "elevation_alone": 82.038,
+   "geomagnetic_alone": 1.697,
+   "joint_covariance_interaction": 16.05,
+   "pressure_field_and_soil_water": 0.215,
+   "elevation_shapley": 90.063,
+   "geomagnetic_shapley": 9.722
+  },
+  "neutron|area": {
+   "elevation_alone": 73.578,
+   "geomagnetic_alone": 4.101,
+   "joint_covariance_interaction": 21.557,
+   "pressure_field_and_soil_water": 0.764,
+   "elevation_shapley": 84.357,
+   "geomagnetic_shapley": 14.879
+  },
+  "neutron|population": {
+   "elevation_alone": 82.634,
+   "geomagnetic_alone": 2.527,
+   "joint_covariance_interaction": 14.172,
+   "pressure_field_and_soil_water": 0.666,
+   "elevation_shapley": 89.72,
+   "geomagnetic_shapley": 9.613
+  },
+  "muon|area": {
+   "elevation_alone": 73.661,
+   "geomagnetic_alone": 2.875,
+   "joint_covariance_interaction": 23.286,
+   "pressure_field_and_soil_water": 0.177,
+   "elevation_shapley": 85.305,
+   "geomagnetic_shapley": 14.518
+  },
+  "muon|population": {
+   "elevation_alone": 79.918,
+   "geomagnetic_alone": 2.083,
+   "joint_covariance_interaction": 17.852,
+   "pressure_field_and_soil_water": 0.148,
+   "elevation_shapley": 88.844,
+   "geomagnetic_shapley": 11.009
+  },
+  "air|area": {
+   "elevation_alone": 78.263,
+   "geomagnetic_alone": 1.905,
+   "joint_covariance_interaction": 19.672,
+   "pressure_field_and_soil_water": 0.161,
+   "elevation_shapley": 88.099,
+   "geomagnetic_shapley": 11.74
+  },
+  "air|population": {
+   "elevation_alone": 83.78,
+   "geomagnetic_alone": 1.44,
+   "joint_covariance_interaction": 14.655,
+   "pressure_field_and_soil_water": 0.125,
+   "elevation_shapley": 91.108,
+   "geomagnetic_shapley": 8.767
+  }
+ },
+ "dominant_driver": {
+  "effective": {
+   "area": {
+    "elevation": 0.8109928045050261,
+    "geomagnetic": 0.04741156756962216,
+    "mixed": 0.14159562792535174
+   },
+   "population": {
+    "elevation": 0.8745321161112972,
+    "geomagnetic": 0.017821546712581744,
+    "mixed": 0.10764633717612102
+   },
+   "mean_abs_contribution_pct": {
+    "elevation": {
+     "area": 8.342976134514833,
+     "population": 13.003580565051461
+    },
+    "geomagnetic": {
+     "area": 1.7766479205834813,
+     "population": 3.005205261518243
+    },
+    "atmosphere": {
+     "area": 0.4954094866873902,
+     "population": 0.8296056094909542
+    },
+    "soil_water": {
+     "area": 0.2494856781190855,
+     "population": 0.22687234487602134
+    }
+   },
+   "contribution_range_pct": {
+    "elevation": [
+     -11.831454910270267,
+     179.97649644583998
+    ],
+    "geomagnetic": [
+     -3.084997116472319,
+     7.881384876757385
+    ],
+    "atmosphere": [
+     -3.3024914213164376,
+     0.5741605269734275
+    ],
+    "soil_water": [
+     -0.46124251391366905,
+     2.3815835461630885
+    ]
+   }
+  },
+  "neutron": {
+   "area": {
+    "elevation": 0.782649081891894,
+    "geomagnetic": 0.0535660291640232,
+    "mixed": 0.16378488894408286
+   },
+   "population": {
+    "elevation": 0.7906413059799045,
+    "geomagnetic": 0.02277858110585017,
+    "mixed": 0.1865801129142453
+   },
+   "mean_abs_contribution_pct": {
+    "elevation": {
+     "area": 18.879192306662173,
+     "population": 30.16644889033369
+    },
+    "geomagnetic": {
+     "area": 4.724248881789091,
+     "population": 8.501244954355345
+    },
+    "atmosphere": {
+     "area": 1.1122102140015666,
+     "population": 1.8606004633997886
+    },
+    "soil_water": {
+     "area": 1.5709061783207248,
+     "population": 1.39684082729067
+    }
+   },
+   "contribution_range_pct": {
+    "elevation": [
+     -24.629803856932604,
+     503.81680935822385
+    ],
+    "geomagnetic": [
+     -6.7159715935515925,
+     28.447450671595988
+    ],
+    "atmosphere": [
+     -4.893777363639892,
+     1.4035042614237785
+    ],
+    "soil_water": [
+     -2.7764233787962223,
+     16.40117412065093
+    ]
+   }
+  }
+ },
+ "saa_field_models": {
+  "dipole": {
+   "rc_mean": 13.820629352697408,
+   "rc_sd": 0.39685107048811424,
+   "rc_min": 11.28489875793457,
+   "rc_max": 14.091723442077637,
+   "sea_level_effective_min_max": [
+    29.698382697830862,
+    31.164112384818555
+   ],
+   "sea_level_neutron_min_max": [
+    3.622172811953763,
+    4.428534063416788
+   ],
+   "sea_level_sd_ln_effective": 0.005179587247982051,
+   "sea_level_sd_ln_neutron": 0.020410807960983216,
+   "mean_effective_area": 33.80077340456507,
+   "mean_effective_pop": 35.090453989583665,
+   "mean_neutron_area": 5.093450053627591,
+   "mean_neutron_pop": 5.579319498542905
+  },
+  "quadrupole": {
+   "rc_mean": 11.315737781051627,
+   "rc_sd": 0.45880668967029603,
+   "rc_min": 9.007869720458984,
+   "rc_max": 11.879837989807129,
+   "sea_level_effective_min_max": [
+    31.005032478966747,
+    32.31906145771961
+   ],
+   "sea_level_neutron_min_max": [
+    4.076293958941776,
+    4.915608873976334
+   ],
+   "sea_level_sd_ln_effective": 0.004637254028989046,
+   "sea_level_sd_ln_neutron": 0.02142066273333372,
+   "mean_effective_area": 35.46321091717836,
+   "mean_effective_pop": 36.924442950063856,
+   "mean_neutron_area": 5.724772466291153,
+   "mean_neutron_pop": 6.306117684502634
+  },
+  "igrf2025": {
+   "rc_mean": 11.508073577119942,
+   "rc_sd": 1.2070280075376347,
+   "rc_min": 7.424488067626953,
+   "rc_max": 13.071413040161133,
+   "sea_level_effective_min_max": [
+    30.40130274345234,
+    33.32751284169546
+   ],
+   "sea_level_neutron_min_max": [
+    3.8645762942415307,
+    5.390843346660877
+   ],
+   "sea_level_sd_ln_effective": 0.015968632956396327,
+   "sea_level_sd_ln_neutron": 0.05216149967879826,
+   "mean_effective_area": 35.41324740768141,
+   "mean_effective_pop": 37.44462528560442,
+   "mean_neutron_area": 5.729628709896513,
+   "mean_neutron_pop": 6.576813467770654
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "points": 400,
+ "ranges": {
+  "W": [
+   0,
+   150
+  ],
+  "cutoff_GV": [
+   5,
+   16
+  ],
+  "depth_gcm2": [
+   700,
+   1045
+  ],
+  "water_fraction": [
+   0.0,
+   0.6
+  ],
+  "free_atmosphere_points": 40
+ },
+ "ICRP116": {
+  "max_relative_error_total": 0.0006078150142136973,
+  "max_relative_error_by_component": {
+   "neutron": 0.0010256987165226938,
+   "proton": 0.0016267208331584015,
+   "ions": 0.0037845897731794143,
+   "muon": 0.0022046146656742316,
+   "electron": 0.0011838458214965542,
+   "photon": 0.0012003199924333074
+  }
+ },
+ "Air-pGy": {
+  "max_relative_error_total": 0.0010445889958254906,
+  "max_relative_error_by_component": {
+   "proton": 0.0006122657869923609,
+   "ions": 0.0007653584919659062,
+   "muon": 0.0023845520622857164,
+   "electron": 0.0011858737834660182
+  }
+ },
+ "h10ICRP": {
+  "max_relative_error_total": 0.0007760978326476486,
+  "max_relative_error_by_component": {
+   "neutron": 0.0020200964090713036,
+   "proton": 0.0009489660519201859,
+   "ions": 0.0039392550511401225,
+   "muon": 0.002728210983505841,
+   "electron": 0.0011504948200748988,
+   "photon": 0.0011922773295949263
+  }
+ },
+ "distributed_sample_Tokyo_Smin": [
+  {
+   "depth_gcm2": 1033.0,
+   "water_fraction": 0.2,
+   "parma_nSvh": 31.62186,
+   "table_nSvh": 31.621800122890264
+  },
+  {
+   "depth_gcm2": 1033.0,
+   "water_fraction": 10.0,
+   "parma_nSvh": 32.4112,
+   "table_nSvh": 32.411139138801666
+  },
+  {
+   "depth_gcm2": 1000.0,
+   "water_fraction": 10.0,
+   "parma_nSvh": 36.1584,
+   "table_nSvh": 36.158360102951306
+  },
+  {
+   "depth_gcm2": 950.0,
+   "water_fraction": 10.0,
+   "parma_nSvh": 42.932570000000005,
+   "table_nSvh": 42.93252510957611
+  },
+  {
+   "depth_gcm2": 900.0,
+   "water_fraction": 10.0,
+   "parma_nSvh": 52.089330000000004,
+   "table_nSvh": 52.08928583903523
+  },
+  {
+   "depth_gcm2": 850.0,
+   "water_fraction": 10.0,
+   "parma_nSvh": 64.06316,
+   "table_nSvh": 64.06311006357592
+  },
+  {
+   "depth_gcm2": 800.0,
+   "water_fraction": 10.0,
+   "parma_nSvh": 80.85966,
+   "table_nSvh": 80.85960157885063
+  },
+  {
+   "depth_gcm2": 750.0,
+   "water_fraction": 10.0,
+   "parma_nSvh": 103.78,
+   "table_nSvh": 103.77998039411816
+  },
+  {
+   "depth_gcm2": 700.0,
+   "water_fraction": 10.0,
+   "parma_nSvh": 135.9155,
+   "table_nSvh": 135.9154266906273
+  },
+  {
+   "depth_gcm2": 650.0,
+   "water_fraction": 10.0,
+   "parma_nSvh": 183.3949,
+   "table_nSvh": 183.39481497551344
+  },
+  {
+   "depth_gcm2": 600.0,
+   "water_fraction": 10.0,
+   "parma_nSvh": 247.6807,
+   "table_nSvh": 247.68050506453366
+  }
+ ]
+}
